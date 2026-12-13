@@ -1096,6 +1096,19 @@ nav.solid .citybar .all { color: var(--dark); }
   .mc-card { height: 72vh; height: 72svh; max-height: 620px; }
   .mc-info { left: 20px; right: 20px; bottom: 36px; }
 }
+
+/* 13.12 (Ленар, телефон): форма заявки не шире экрана, кнопки-переключатели переносят текст;
+   на узком экране поля в один столбец; кнопка «🔗» в карточке тура — вверху справа, не на цене. */
+.fform, .field, .frow > * { min-width: 0; }
+.form-wrap { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
+.form-wrap > * { min-width: 0; }
+@media (max-width: 768px) { .form-wrap { grid-template-columns: minmax(0,1fr); } }
+.frow { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
+.field input, .field select, .field textarea { min-width: 0; max-width: 100%; width: 100%; box-sizing: border-box; }
+.whensw { grid-template-columns: minmax(0,1fr) minmax(0,1fr); }
+.whensw-b { white-space: normal; line-height: 1.2; padding: 10px 8px; overflow-wrap: anywhere; }
+@media (max-width: 480px) { .frow { grid-template-columns: minmax(0,1fr); } }
+@media (max-width: 768px) { .bc-link { bottom: auto; top: 12px; } }
 </style>
 <!-- langsw -->
 <link rel="alternate" hreflang="ru" href="https://narada-travels.com/mui-ne/">
