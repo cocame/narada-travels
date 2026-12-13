@@ -1101,6 +1101,8 @@ a.dir-t { display: block; text-decoration: none; color: inherit; }
 .whensw-b { white-space: normal; line-height: 1.2; padding: 10px 8px; overflow-wrap: anywhere; }
 @media (max-width: 480px) { .frow { grid-template-columns: minmax(0,1fr); } }
 @media (max-width: 768px) { .bc-link { bottom: auto; top: 12px; } }
+.regsw { flex-wrap: wrap; }
+.regsw-b { flex: 1 1 28%; white-space: nowrap; }
 </style>
 <!-- langsw -->
 <link rel="alternate" hreflang="ru" href="https://narada-travels.com/vietnam/">
@@ -1218,7 +1220,6 @@ function источникЗаявки(){
         <a href="/nha-trang/">Нячанг</a>
         <a class="c2" href="/hanoi/">Ханой</a>
         <a class="c2" href="/ho-chi-minh/">Хошимин</a>
-        <a class="c2" href="/mui-ne/">Муйне</a>
         <span class="on c2">Все<span class="all-long"> направления</span></span>
       </div></div>
     <div class="nav-r"><!-- langsw --><span class="langsw has2" aria-label="Language"><a href="/vietnam/" hreflang="ru" lang="ru" aria-current="true">RU</a><a href="/en/vietnam/" hreflang="en" lang="en">EN</a></span><!-- /langsw -->      <ul class="nav-links">
@@ -1235,7 +1236,6 @@ function источникЗаявки(){
   <div class="citybar2"><div class="citybar-in">
       <a href="/hanoi/">Ханой</a>
       <a href="/ho-chi-minh/">Хошимин</a>
-      <a href="/mui-ne/">Муйне</a>
       <span class="on">Все<span class="all-long"> направления</span></span>
   </div><!-- langsw --><span class="langsw m2" aria-label="Language"><a href="/vietnam/" hreflang="ru" lang="ru" aria-current="true">RU</a><a href="/en/vietnam/" hreflang="en" lang="en">EN</a></span><!-- /langsw --></div>
 </nav>
@@ -1336,7 +1336,6 @@ function источникЗаявки(){
             <button type="button" class="regsw-b" data-region="nhatrang">Нячанг</button>
             <button type="button" class="regsw-b" data-region="hcm">Хошимин</button>
             <button type="button" class="regsw-b" data-region="hanoi">Ханой</button>
-            <button type="button" class="regsw-b only-preview" data-region="muine">Муйне</button>
           </div>
           <div class="reghint">Выбран по странице, с которой вы пришли. Можно переключить.</div>
         </div>
@@ -1600,9 +1599,6 @@ const REGION_TOURS = {
     ["Ханой — Ханой, Ниньбинь и Халонг, 3 дня","Ханой, Ниньбинь и Халонг, 3 дня"],
     ["Ханой — Хазянгское кольцо, 4 дня","Хазянгское кольцо, 4 дня"],
     ["Ханой — Другое, напишу в сообщении","Другое, напишу в сообщении"]
-  ],
-  muine: [
-    ["Муйне — Подобрать программу","Подобрать программу, напишу в сообщении"]
   ]
 };
 

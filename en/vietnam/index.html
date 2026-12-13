@@ -1100,6 +1100,8 @@ a.dir-t { display: block; text-decoration: none; color: inherit; }
 .whensw-b { white-space: normal; line-height: 1.2; padding: 10px 8px; overflow-wrap: anywhere; }
 @media (max-width: 480px) { .frow { grid-template-columns: minmax(0,1fr); } }
 @media (max-width: 768px) { .bc-link { bottom: auto; top: 12px; } }
+.regsw { flex-wrap: wrap; }
+.regsw-b { flex: 1 1 28%; white-space: nowrap; }
 </style>
 <!-- langsw -->
 <link rel="alternate" hreflang="ru" href="https://narada-travels.com/vietnam/">
@@ -1217,7 +1219,6 @@ function источникЗаявки(){
         <a href="/en/nha-trang/">Nha Trang</a>
         <a class="c2" href="/en/hanoi/">Hanoi</a>
         <a class="c2" href="/en/ho-chi-minh/">Ho Chi Minh</a>
-        <a class="c2" href="/en/mui-ne/">Mui Ne</a>
         <span class="on c2">All<span class="all-long"> destinations</span></span>
       </div></div>
     <div class="nav-r"><!-- langsw --><span class="langsw has2" aria-label="Language"><a href="/vietnam/" hreflang="ru" lang="ru">RU</a><a href="/en/vietnam/" hreflang="en" lang="en" aria-current="true">EN</a></span><!-- /langsw -->      <ul class="nav-links">
@@ -1234,7 +1235,6 @@ function источникЗаявки(){
   <div class="citybar2"><div class="citybar-in">
       <a href="/en/hanoi/">Hanoi</a>
       <a href="/en/ho-chi-minh/">Ho Chi Minh</a>
-      <a href="/en/mui-ne/">Mui Ne</a>
       <span class="on">All<span class="all-long"> destinations</span></span>
   </div><!-- langsw --><span class="langsw m2" aria-label="Language"><a href="/vietnam/" hreflang="ru" lang="ru">RU</a><a href="/en/vietnam/" hreflang="en" lang="en" aria-current="true">EN</a></span><!-- /langsw --></div>
 </nav>
@@ -1291,7 +1291,7 @@ function источникЗаявки(){
       </div>
       <span class="dir-go">Soon</span>
     </a>
-    <a class="bc dir-t vt-muine" href="/en/mui-ne/">
+    <a class="bc dir-t vt-muine" href="/mui-ne/">
       <img src="/mui-ne/images/hero.jpg?v=2" alt="Mui Ne dunes at sunset" loading="lazy">
       <div class="bc-info">
         <h3 class="bc-title">Mui Ne</h3>
@@ -1335,7 +1335,6 @@ function источникЗаявки(){
             <button type="button" class="regsw-b" data-region="nhatrang">Nha Trang</button>
             <button type="button" class="regsw-b" data-region="hcm">Ho Chi Minh</button>
             <button type="button" class="regsw-b" data-region="hanoi">Hanoi</button>
-            <button type="button" class="regsw-b only-preview" data-region="muine">Mui Ne</button>
           </div>
           <div class="reghint">Pre-selected from the page you came from. You can change it.</div>
         </div>
@@ -1599,9 +1598,6 @@ const REGION_TOURS = {
     ["Hanoi — Hanoi, Ninh Binh and Ha Long, 3 days","Hanoi, Ninh Binh and Ha Long, 3 days"],
     ["Hanoi — Ha Giang Loop, 4 days","Ha Giang Loop, 4 days"],
     ["Hanoi — Something else, I'll explain in the message","Other, I'll write in the message"]
-  ],
-  muine: [
-    ["Mui Ne — Help me choose a program","Help me choose a program, I'll write in the message"]
   ]
 };
 

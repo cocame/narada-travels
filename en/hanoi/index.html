@@ -1124,6 +1124,8 @@ nav.solid .citybar .all { color: var(--dark); }
 .whensw-b { white-space: normal; line-height: 1.2; padding: 10px 8px; overflow-wrap: anywhere; }
 @media (max-width: 480px) { .frow { grid-template-columns: minmax(0,1fr); } }
 @media (max-width: 768px) { .bc-link { bottom: auto; top: 12px; } }
+.regsw { flex-wrap: wrap; }
+.regsw-b { flex: 1 1 28%; white-space: nowrap; }
 </style>
 <!-- langsw -->
 <link rel="alternate" hreflang="ru" href="https://narada-travels.com/hanoi/">
@@ -1236,7 +1238,6 @@ function источникЗаявки(){
         <a href="/en/nha-trang/">Nha Trang</a>
         <span class="on c2">Hanoi</span>
         <a class="c2" href="/en/ho-chi-minh/">Ho Chi Minh</a>
-        <a class="c2" href="/en/mui-ne/">Mui Ne</a>
         <a class="all only-preview c2" href="/en/vietnam/">All<span class="all-long"> destinations</span><span class="arw">→</span></a>
       </div></div>
     <div class="nav-r"><!-- langsw --><span class="langsw has2" aria-label="Language"><a href="/hanoi/" hreflang="ru" lang="ru">RU</a><a href="/en/hanoi/" hreflang="en" lang="en" aria-current="true">EN</a></span><!-- /langsw -->      <ul class="nav-links">
@@ -1253,7 +1254,6 @@ function источникЗаявки(){
   <div class="citybar2"><div class="citybar-in">
       <span class="on">Hanoi</span>
       <a href="/en/ho-chi-minh/">Ho Chi Minh</a>
-      <a href="/en/mui-ne/">Mui Ne</a>
       <a class="all" href="/en/vietnam/">All<span class="all-long"> destinations</span><span class="arw">→</span></a>
   </div><!-- langsw --><span class="langsw m2" aria-label="Language"><a href="/hanoi/" hreflang="ru" lang="ru">RU</a><a href="/en/hanoi/" hreflang="en" lang="en" aria-current="true">EN</a></span><!-- /langsw --></div>
 </nav>
@@ -1399,10 +1399,6 @@ function источникЗаявки(){
       <img src="/images/cities/hcm.jpg" alt="Ho Chi Minh" loading="lazy">
       <span class="mc-info"><b>Ho Chi Minh</b><span>Saigon city tour, Cu Chi tunnels, Mekong Delta</span><span class="mc-go">See tours →</span></span>
     </a>
-    <a class="mc-card soon only-preview" href="/en/mui-ne/">
-      <img src="/images/cities/muine.jpg" alt="Mui Ne" loading="lazy">
-      <span class="mc-info"><b>Mui Ne</b><span>Dunes, Fairy Stream and a fishing village</span><span class="mc-go">Soon</span></span>
-    </a>
   </div>
   <div class="mc-dots" aria-label="Choose a city"></div>
 </section>
@@ -1455,7 +1451,6 @@ function источникЗаявки(){
             <button type="button" class="regsw-b" data-region="nhatrang">Nha Trang</button>
             <button type="button" class="regsw-b" data-region="hcm">Ho Chi Minh</button>
             <button type="button" class="regsw-b" data-region="hanoi">Hanoi</button>
-            <button type="button" class="regsw-b only-preview" data-region="muine">Mui Ne</button>
           </div>
           <div class="reghint">Pre-selected from the page you came from. You can change it.</div>
         </div>
@@ -1502,7 +1497,7 @@ function источникЗаявки(){
 <footer>
   <div class="flogo">Narada Travels</div>
   <p>Hanoi tours with an English- or Russian-speaking guide · Vietnam</p>
-  <p class="fdirs"><a href="/en/">Day tours from Da Nang</a><a href="/en/phu-quoc/">Phu Quoc tours</a><a href="/en/nha-trang/">Nha Trang tours</a><a href="/en/ho-chi-minh/">Ho Chi Minh tours</a><a href="/en/hanoi/">Hanoi tours</a><a href="/en/mui-ne/">Mui Ne tours</a><a class="only-preview" href="/en/vietnam/">All destinations</a></p>
+  <p class="fdirs"><a href="/en/">Day tours from Da Nang</a><a href="/en/phu-quoc/">Phu Quoc tours</a><a href="/en/nha-trang/">Nha Trang tours</a><a href="/en/ho-chi-minh/">Ho Chi Minh tours</a><a href="/en/hanoi/">Hanoi tours</a><a class="only-preview" href="/en/vietnam/">All destinations</a></p>
   <p>© 2026 Narada · <a href="/privacy/#en" style="color:rgba(255,255,255,0.35);text-decoration:underline;text-underline-offset:2px">Privacy policy</a></p>
 </footer>
 
@@ -1763,9 +1758,6 @@ const REGION_TOURS = {
     ["Hanoi — Hanoi, Ninh Binh and Ha Long, 3 days","Hanoi, Ninh Binh and Ha Long, 3 days"],
     ["Hanoi — Ha Giang Loop, 4 days","Ha Giang Loop, 4 days"],
     ["Hanoi — Something else, I'll explain in the message","Other, I'll write in the message"]
-  ],
-  muine: [
-    ["Mui Ne — Help me choose a program","Help me choose a program, I'll write in the message"]
   ]
 };
 

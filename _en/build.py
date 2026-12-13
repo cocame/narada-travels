@@ -18,7 +18,7 @@ DICT = os.path.join(ROOT, '_en', 'strings.json')
 
 # русская страница → каталог (у корня каталог пустой)
 PAGES = ['', 'ba-na-hills', 'danang-one-day', 'hoi-an', 'hue', 'phu-quoc', 'nha-trang',
-         'vietnam', 'ho-chi-minh', 'hanoi', 'mui-ne', 'uslugi']
+         'vietnam', 'ho-chi-minh', 'hanoi', 'uslugi']
 # Политика уже двуязычная: английская часть — /privacy/#en, отдельной страницы не делаем
 EN_DIRS = set(PAGES)
 
