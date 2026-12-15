@@ -1392,5 +1392,8 @@
 ["Утренний выезд", "Morning trip"],
 ["Вечерний выезд", "Evening trip"],
 ["Выезд на пляж морских звёзд", "Trip to Starfish Beach"],
-["Закат над морем на Фукуоке", "Sunset over the sea on Phu Quoc"]
+["Закат над морем на Фукуоке", "Sunset over the sea on Phu Quoc"],
+["Обмен валюты", "Currency exchange"],
+["Обмен любой валюты. Нажмите кнопку: откроется обменник, дальше всё оформляется на его странице.", "Exchange any currency. Tap the button to open the exchange; everything else is done on its page."],
+["Перейти в обменник", "Go to the exchange"]
 ]

@@ -119,6 +119,8 @@ button {
   font-size: 15px; font-weight: 600; cursor: pointer; transition: background .2s;
 }
 button:hover { background: var(--accent-hover); }
+.ext-btn { display: block; box-sizing: border-box; width: 100%; margin-top: 4px; padding: 14px; text-align: center; border-radius: var(--btn-r); background: var(--accent); color: #fff; font-weight: 600; font-size: 15px; text-decoration: none; transition: background .2s; }
+.ext-btn:hover { background: var(--accent-hover); }
 
 .msg {
   display: none; margin-top: 12px; padding: 13px 15px; border-radius: var(--r);
@@ -238,7 +240,11 @@ var SERVICES = [
     points: ['Устный перевод и сопровождение', 'Укажите языки, тип события, дату и длительность', 'Письменный перевод и заверение документов уточняйте в заявке'],
     fields: [['Языки перевода', 'text', 1],
              ['Тип события', 'select:Больница|Документы и оформление|Деловая встреча|Поездка или сопровождение|Другое', 1],
-             ['Дата', 'date', 1], ['Время начала', 'time', 0], ['Длительность (часов)', 'number', 0], ['Город и место', 'text', 1]] }
+             ['Дата', 'date', 1], ['Время начала', 'time', 0], ['Длительность (часов)', 'number', 0], ['Город и место', 'text', 1]] },
+  { id: 'exchange', icon: '💱', title: 'Обмен валюты',
+    lead: 'Обмен любой валюты. Нажмите кнопку: откроется обменник, дальше всё оформляется на его странице.',
+    points: [], fields: [],
+    link: 'https://bitcoinbox.io/albrt-3k39gp', linkText: 'Перейти в обменник' }
 ];
 
 function field(id, i, f) {
@@ -271,6 +277,20 @@ var list = document.getElementById('list');
 SERVICES.forEach(function (s) {
   var d = document.createElement('details');
   d.id = s.id;
+  if (s.link) {
+    var d2 = document.createElement('details');
+    d2.id = s.id;
+    d2.innerHTML = '<summary>' + s.icon + ' ' + s.title + '</summary><div class="body"><p>' + s.lead + '</p>'
+      + '<a class="ext-btn" href="' + s.link + '" target="_blank" rel="noopener noreferrer">' + s.linkText + '</a></div>';
+    // как у заявки: в приложении новое окно иногда не открывается молча — тогда идём по ссылке в этом же окне
+    d2.querySelector('a').addEventListener('click', function (e) {
+      e.preventDefault();
+      var w = window.open(this.href, '_blank');
+      if (!w) location.href = this.href;
+    });
+    list.appendChild(d2);
+    return;
+  }
   var h = '<summary>' + s.icon + ' ' + s.title + '</summary><div class="body"><p>' + s.lead + '</p><ul>'
         + s.points.map(function (p) { return '<li>' + p + '</li>'; }).join('') + '</ul>'
         + '<form data-title="' + s.title + '">';
