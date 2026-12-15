@@ -86,6 +86,12 @@ document.addEventListener('DOMContentLoaded', function () {
      и в обычном браузере, а в приложении съезжала бы в строку. */
   .regnav a.app-only { display: none; }
   html.in-app .regnav a.app-only { display: block; }
+  /* Приложение (14.12): в шапке только Дананг, Нячанг, Фукуок и Услуги; остальные пункты меню скрыты.
+     На сайте в браузере всё остаётся как было. */
+  .citybar-in > a.app-only { display: none; }
+  html.in-app .citybar-in > a.app-only { display: block; }
+  html.in-app .citybar .c2, html.in-app .citybar2 { display: none !important; }
+  html.in-app .nav-links, html.in-app .burger { display: none !important; }
 </style>
 
 <title>Tours from Nha Trang with an English- or Russian-Speaking Guide | Narada Travels</title>
@@ -1212,6 +1218,7 @@ function источникЗаявки(){
         <a class="c2" href="/en/hanoi/">Hanoi</a>
         <a class="c2" href="/en/ho-chi-minh/">Ho Chi Minh</a>
         <a class="all only-preview c2" href="/en/vietnam/">All<span class="all-long"> destinations</span><span class="arw">→</span></a>
+<a class="app-only usl" href="/en/uslugi/">Services</a>
       </div></div>
     <div class="nav-r"><!-- langsw --><span class="langsw has2" aria-label="Language"><a href="/nha-trang/" hreflang="ru" lang="ru">RU</a><a href="/en/nha-trang/" hreflang="en" lang="en" aria-current="true">EN</a></span><!-- /langsw -->      <ul class="nav-links">
         <li><a href="#tours">Tours</a></li>

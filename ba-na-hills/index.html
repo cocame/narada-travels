@@ -104,6 +104,12 @@ html.preview .only-public { display: none !important; }
      и в обычном браузере, а в приложении съезжала бы в строку. */
   .regnav a.app-only { display: none; }
   html.in-app .regnav a.app-only { display: block; }
+  /* Приложение (14.12): в шапке только Дананг, Нячанг, Фукуок и Услуги; остальные пункты меню скрыты.
+     На сайте в браузере всё остаётся как было. */
+  .citybar-in > a.app-only { display: none; }
+  html.in-app .citybar-in > a.app-only { display: block; }
+  html.in-app .citybar .c2, html.in-app .citybar2 { display: none !important; }
+  html.in-app .nav-links, html.in-app .burger { display: none !important; }
 </style>
 
 <title>Ба На Хиллс и Золотой мост, Вьетнам — экскурсия из Дананга | Narada Travels</title>

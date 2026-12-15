@@ -90,6 +90,12 @@ document.addEventListener('DOMContentLoaded', function () {
      и в обычном браузере, а в приложении съезжала бы в строку. */
   .regnav a.app-only { display: none; }
   html.in-app .regnav a.app-only { display: block; }
+  /* Приложение (14.12): в шапке только Дананг, Нячанг, Фукуок и Услуги; остальные пункты меню скрыты.
+     На сайте в браузере всё остаётся как было. */
+  .citybar-in > a.app-only { display: none; }
+  html.in-app .citybar-in > a.app-only { display: block; }
+  html.in-app .citybar .c2, html.in-app .citybar2 { display: none !important; }
+  html.in-app .nav-links, html.in-app .burger { display: none !important; }
 </style>
 
 <title>Экскурсии во Вьетнаме с русскоязычным гидом | Narada Travels</title>
@@ -1221,6 +1227,7 @@ function источникЗаявки(){
         <a class="c2" href="/hanoi/">Ханой</a>
         <a class="c2" href="/ho-chi-minh/">Хошимин</a>
         <span class="on c2">Все<span class="all-long"> направления</span></span>
+<a class="app-only usl" href="/uslugi/">Услуги</a>
       </div></div>
     <div class="nav-r"><!-- langsw --><span class="langsw has2" aria-label="Language"><a href="/vietnam/" hreflang="ru" lang="ru" aria-current="true">RU</a><a href="/en/vietnam/" hreflang="en" lang="en">EN</a></span><!-- /langsw -->      <ul class="nav-links">
         <li><a href="#tours">Экскурсии</a></li>
